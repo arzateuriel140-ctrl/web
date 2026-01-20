@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi página web</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .imagenes img {
+            width: 200px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Proyecto 2026</h1>
+    
+    <p>
+        Por: Jesús Miguel Pérez Pliego
+        Naomi Danae Teja Hernández
+        Dayane Sánchez González
+    </p>
+    
+    <h2>Cultura digital</h2>
+    <h3>Misión del proyecto</h3>
+
+    <p>
+        Dar a conocer cada asignatura mediante la explicación de los proyectos realizados, mostrando el aprendizaje obtenido a lo largo del ciclo escolar.
+    </p>
+
+
+<h3>Ciencias Sociales </h3>
+
+    <p>
+        En esta materia realizamos un video donde explicamos un tema asignado por el docente. Nuestro trabajo consistia en explicar que es, por que es importante y como se relaciona en la vida diaria. E l tema que nos toco desarrollar es sobre la Secretaria de Salud, el cual expusimos de manera clara y organizada.
+    </p>
+    
+    
+    <div class="imagenes">
+        <img src="https://i.ibb.co/x8M5nwpp/Whats-App-Image-2026-01-19-at-7-41-15-PM.jpg" alt="Imagen 1">
+        </div>
+        
+        <h3>Laboratorio de Investigación</h3>
+
+    <p>
+        En esta asignatura elaboramos una encuesta digital utilizando google forms. E l objetivo fue crear preguntas dirigidas a nuestros compañeros, relacionadas con un tema elegido por nosotros. A traves de esta actividad aprendimos a recolectar información y y analizar respuestas de forma digital.
+    </p>
+        
+         <div class="imagenes">
+        <img src="https://i.ibb.co/WNth1Mjc/Whats-App-Image-2026-01-19-at-7-41-15-PM-1.jpg" alt="Imagen 2">
+        </div>
+        
+        <h3>La Materia y sus Intracciones</h3>
+
+    <p>
+       Durante esta materia abordamos el tema de las inteligencias artificiales, analizando sus usos y las razones de su desarrollo.
+       Como actividad principal realizamos un articulo donde explicamos tres tipos de inteligencias artificiales, además de incluir google forms como una herramienta mas ya que fue utilizada en la materia de laboratorio de investigación.
+    </p>
+        
+         <div class="imagenes">
+        <img src="https://i.ibb.co/jFbvTCB/Whats-App-Image-2026-01-19-at-7-41-16-PM.jpg" alt="Imagen 3">
+        </div>
+        
+        <h3>Humanidades</h3>
+
+    <p>
+       En esta asignatura el profesor nos pidio leer el libro SEÑOR DIOS, SOY ANNA. A partir de esta lectura realizamos un proyecto en el que elaboramos resumenes, seleccionamos frases importantes y destacamos palabras claves relacionadas con la historia.
+    </p>
+         <div class="imagenes">
+        <img src="https://i.ibb.co/HTd2BC4C/Whats-App-Image-2026-01-19-at-7-41-15-PM-2.jpg" alt="Imagen 4">
+    </div>
+    
+    <h3>CIERRE</h3>
+
+    <p>
+        Estas son algunas de las asignaturas que cursamos junto con los proyectos que desarrollamos en cada una de ellas.
+    </p>
+
+</body>
+</html>
